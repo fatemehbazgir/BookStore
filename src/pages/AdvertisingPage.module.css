@@ -1,0 +1,78 @@
+.form {
+  width: 780px;
+  height: 610px;
+  border: 1px solid black;
+  margin: 0 auto;
+  position: relative;
+}
+.backHome {
+  position: absolute;
+  left: 22px;
+  top: 20px;
+  background-color: #e2e2e2;
+  padding: 10px;
+  border: 1px solid #a4e4e4;
+}
+.first {
+  margin-top: 50px;
+  margin-right: 22px;
+  font-size: 1.3rem;
+}
+.container {
+    display: flex;
+  margin: 0 22px;
+  width: 0 600px;
+  height: 300px;
+  background-color: #e2e2e2;
+  border: 1px solid black;
+  padding: 20px 20px 60px;
+  position: relative;
+}
+
+.bookName input {
+  margin-right: 50px;
+  width: 300px;
+  padding: 8px;
+}
+.category input {
+  margin-right: 36px;
+  width: 300px;
+  padding: 8px;
+}
+.price input {
+  margin-right: 68px;
+  width: 300px;
+  padding: 8px;
+}
+.description input {
+  margin-right: 43px;
+  width: 300px;
+  padding: 8px;
+}
+.address input {
+  margin-right: 11px;
+  width: 300px;
+  padding: 8px;
+}
+
+.email input {
+  margin-right: 14px;
+  width: 300px;
+  padding: 8px;
+}
+.submit {
+  position: absolute;
+  right: 225px;
+  width: 300px;
+  padding: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.url input{
+    width: 140px;
+    height: 140px;
+    text-align: center;
+    margin-right: 60px;
+    margin-top: 30px;
+}

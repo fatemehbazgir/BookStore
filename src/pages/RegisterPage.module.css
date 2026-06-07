@@ -1,0 +1,87 @@
+.form {
+  width: 700px;
+  height: 550px;
+  border: 1px solid black;
+  margin: 0 auto;
+  position: relative;
+}
+.backHome {
+  position: absolute;
+  left: 40px;
+  top: 20px;
+  background-color: #e2e2e2;
+  padding: 10px;
+  border: 1px solid #a4e4e4;
+}
+.first {
+  margin-top: 50px;
+  margin-right: 100px;
+  font-size: 1.5rem;
+}
+.container {
+  margin: 0 100px;
+  width: 0 auto;
+  height: 215px;
+  background-color: #e2e2e2;
+  border: 1px solid black;
+  padding: 30px;
+  position: relative;
+}
+
+.email label {
+  position: absolute;
+  top: 20px;
+  right: 60px;
+  font-weight: bold;
+}
+.email input {
+  position: absolute;
+  top: 45px;
+  right: 130px;
+  width: 250px;
+  padding: 8px;
+}
+.firstPassword label {
+  position: absolute;
+  top: 99px;
+  right: 60px;
+  font-weight: bold;
+}
+.firstPassword input {
+  position: absolute;
+  top: 128px;
+  right: 130px;
+  width: 250px;
+  padding: 8px;
+}
+.secondPassword label {
+  position: absolute;
+  top: 170px;
+  right: 60px;
+  font-weight: bold;
+}
+.secondPassword input {
+  position: absolute;
+  top: 206px;
+  right: 130px;
+  width: 250px;
+  padding: 8px;
+}
+
+.userRegister {
+  position: absolute;
+  right: 200px;
+  width: 300px;
+  padding: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.register {
+  position: absolute;
+  bottom: 30px;
+  right: 100px;
+}
+.register a {
+  text-decoration: underline;
+}

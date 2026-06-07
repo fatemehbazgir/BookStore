@@ -1,0 +1,65 @@
+.container {
+  width: 100%;
+  border: 2px dashed #e2e2e2;
+  padding: 30px 30px 30px 0;
+  border-radius: 35px;
+}
+
+.container label {
+  margin-right: 30px;
+}
+.container input {
+  margin-right: 30px;
+  width: 300px;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px dashed #fe5d42;
+}
+.container input:focus {
+  outline: none;
+}
+
+.container select {
+  margin-right: 59px;
+  margin-top: 30px;
+  width: 318px;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px dashed #fe5d42;
+}
+.comments {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  width: 50%;
+}
+
+.comments textarea {
+  margin-right: 30px;
+  margin-top: 15px;
+  border: 1px dashed #fe5d42;
+  resize: none;
+}
+.comments textarea:focus {
+  outline: none;
+}
+.title {
+  margin-right: 7px;
+  width: fit-content;
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-align: center;
+  color: #fe5d42;
+}
+
+.submit {
+  width: 150px;
+  padding: 10px 20px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-right: 33px;
+  border-radius: 12px;
+  background: none;
+  color: #fe5d42;
+  border: 2px dashed;
+}

@@ -1,0 +1,92 @@
+.header {
+  display: flex;
+  align-items: center;
+  background-color: #fe5d42;
+  color: #fff;
+  padding: 10px 20px;
+  margin: 0 10px 60px;
+  border-radius: 10px;
+}
+
+.header a {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.homePage {
+  margin-right: 50px;
+}
+.homePage:hover {
+  transition: all 0.2s ease-in;
+  color: #000;
+}
+
+.shopping {
+  font-size: 1.6rem;
+  background-color: #fff;
+  text-align: center;
+  color: #fe5d42;
+  height: 35px;
+  width: 35px;
+  border-radius: 9px;
+  padding: 2px;
+  position: relative;
+  margin-right: 620px;
+}
+.shopping span {
+  font-size: 0.9rem;
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  background-color: #000;
+  color: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+}
+
+.userProfile {
+  margin-right: 30px;
+}
+.userProfile a {
+  font-size: 1.2rem;
+}
+.userProfile a:hover {
+  transition: all 0.2s ease-in;
+  color: #000;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fe5d42;
+  padding: 20px;
+  margin: 10px;
+  margin-top: 80px;
+  border-radius: 10px;
+  color: #fff;
+  text-align: justify;
+}
+.paragraph {
+  width: 60%;
+}
+.footer div {
+  width: 30%;
+}
+.footer div > p {
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-right: 46px;
+  font-weight: 600;
+  font-size: 1.3rem;
+  border: 1px dashed #e2e2e2;
+}
+
+.footer div ul li {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  padding: 5px;
+}
